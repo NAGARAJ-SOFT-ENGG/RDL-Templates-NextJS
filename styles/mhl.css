@@ -1,0 +1,86 @@
+table td {
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+}
+
+table {
+  margin: 0 !important;
+}
+
+* {
+  font-family: Arial !important;
+
+}
+
+.mhl {
+  position: relative;
+  page-break-after: always;
+}
+
+.table {
+  --bs-table-bg: transparent !important;
+}
+
+p {
+  margin-bottom: 4px !important;
+}
+
+.fs-9pt {
+  font-size: 9pt !important;
+}
+
+.fs-10pt {
+  font-size: 10pt !important;
+}
+
+.fs-13pt {
+  font-size: 13pt !important;
+}
+
+/* table tr {
+  vertical-align: text-top !important;
+} */
+.pT-2pt {
+  padding-top: 2pt !important;
+}
+
+.heading td,
+.top-header td,
+.top-header {
+  color: #00984a;
+  font-weight: 700;
+  text-decoration: none !important;
+}
+
+table th {
+  padding: 2px 0px !important;
+}
+
+.common-tabular-tr ul {
+  margin-bottom: 4px;
+}
+
+.seperatorBreakTag *,
+.seperatorBreakTag {
+  font-size: 10pt;
+}
+
+ul {
+  margin-bottom: 0px !important;
+}
+
+body {
+  font-size: 10pt;
+}
+
+.interpretation-9pt *, .interpretation-9pt {
+  font-size: 9pt;
+}
+
+.interpretation-td {
+  padding-left: 2.66px !important;
+}
+
+.no-margin {
+  margin: 0px !important;
+}

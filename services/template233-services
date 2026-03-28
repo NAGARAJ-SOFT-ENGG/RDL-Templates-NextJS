@@ -1,0 +1,67 @@
+import { GET_IMAGES_FOR_INTERPRETATION_GENETICS, GET_IMGS_FOR_CHROMOSOMS_SUB_REPORT, GET_INV_VALUES_REPORT_GENETICS, TESTED_DEVICE_NAME_LIST, GET_INV_VALUES_REPORT_KARYOTYPE,GET_IMAGES_FOR_CHROMOSOMS } from "./api-urls";
+import { get } from "./Service";
+
+export const getInvestigationValuesReportGenetics = async (visitId, orgId, templateId, invId) => {
+    try {
+        const response = await get(`${GET_INV_VALUES_REPORT_GENETICS}?pVisitId=${visitId}&orgId=${orgId}&templateId=${templateId}&invId=${invId}`)
+        return response
+    } catch (e) {
+        console.log(e);
+        return []
+    }
+}
+
+export const getTestedDeviceNameList = async (visitId, orgId, templateId, invId) => {
+    try {
+        const response = await get(`${TESTED_DEVICE_NAME_LIST}?pVisitId=${visitId}&orgId=${orgId}&templateId=${templateId}&invId=${invId}`)
+        return response
+    } catch (e) {
+        console.log(e);
+        return []
+    }
+}
+
+export const getImagesForInterpretationGenetics = async (visitId, orgId, templateId, invId) => {
+    try {
+        const response = await get(`${GET_IMAGES_FOR_INTERPRETATION_GENETICS}?pVisitId=${visitId}&orgId=${orgId}&templateId=${templateId}&invId=${invId}`)
+        return response
+    } catch (e) {
+        console.log(e);
+        return []
+    }
+}
+
+export const getImagesForChromosoms = async (visitId, orgId, templateId, invId) => {
+
+    try {
+        const response = await get(`${GET_IMGS_FOR_CHROMOSOMS_SUB_REPORT}?pVisitId=${visitId}&orgId=${orgId}&templateId=${templateId}&invId=${invId}`)
+        return response
+    } catch (e) {
+        console.log(e);
+        return []
+    }
+}
+
+
+
+export const getInvValuesReportKaryotype = async (visitId, orgId, templateId, invId) => {
+
+    try {
+        const response = await get(`${GET_INV_VALUES_REPORT_KARYOTYPE}?pVisitId=${visitId}&orgId=${orgId}&templateId=${templateId}&invId=${invId}`)
+        return response
+    } catch (e) {
+        console.log(e);
+        return []
+    }
+}
+
+export const getImagesForChromosoms_C0246 = async (visitId, orgId, templateId, invId) => {
+
+    try {
+        const response = await get(`${GET_IMAGES_FOR_CHROMOSOMS}?pVisitId=${visitId}&orgId=${orgId}&templateId=${templateId}&invId=${invId}`)
+        return response
+    } catch (e) {
+        console.log(e);
+        return []
+    }
+}
